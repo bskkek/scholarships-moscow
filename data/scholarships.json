@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-13T06:01:44.451618+00:00",
+ "updated_at": "2026-12-14T06:01:44.457952+00:00",
  "sources_status": {
   "od.globaluni.ru": {
    "ok": true,
    "count": 5,
-   "at": "2026-12-13"
+   "at": "2026-12-14"
   },
   "education-in-russia.com": {
    "ok": false,
    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-   "at": "2026-12-13"
+   "at": "2026-12-14"
   }
  },
  "items": [
@@ -32,7 +32,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-13"
+   "found_at": "2026-12-14"
   },
   {
    "id": "od-Formula-for-Success-Opportunities-Growth-and-Peo",
@@ -53,7 +53,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-13"
+   "found_at": "2026-12-14"
   },
   {
    "id": "od-UrFU-Scientist-Named-Among-Top-2-Most-Cited-Rese",
@@ -74,7 +74,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-13"
+   "found_at": "2026-12-14"
   },
   {
    "id": "od-Plekhanov-University-has-been-included-in-the-to",
@@ -95,7 +95,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-13"
+   "found_at": "2026-12-14"
   },
   {
    "id": "od-HSE-Opens-Middle-East-Office-and-Signs-Agreement",
@@ -116,7 +116,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-13"
+   "found_at": "2026-12-14"
   },
   {
    "id": "quota-gov-2027",
