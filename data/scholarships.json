@@ -1,22 +1,22 @@
 {
- "updated_at": "2026-12-22T06:01:06.179267+00:00",
+ "updated_at": "2026-12-23T06:01:43.786944+00:00",
  "sources_status": {
   "od.globaluni.ru": {
    "ok": true,
    "count": 5,
-   "at": "2026-12-22"
+   "at": "2026-12-23"
   },
   "education-in-russia.com": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-22"
+   "at": "2026-12-23"
   }
  },
  "items": [
   {
-   "id": "od-INRTU-and-Tianjin-University-of-Urban-Constructi",
+   "id": "od-The-Open-Doors-2026-has-concluded-for-participan",
    "kind": "news",
-   "title": "Open Doors: INRTU and Tianjin University of Urban Construction (China) have signed a cooperation agreement",
+   "title": "Open Doors: The Open Doors 2026 has concluded for participants in the bachelor’s and master’s tracks",
    "org": "Open Doors",
    "url": "https://od.globaluni.ru/",
    "city": "روسيا",
@@ -32,7 +32,49 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-22"
+   "found_at": "2026-12-23"
+  },
+  {
+   "id": "od-UrFU-Scientist-Ranks-Second-Among-the-World-s-Yo",
+   "kind": "news",
+   "title": "Open Doors: UrFU Scientist Ranks Second Among the World's Young Economists",
+   "org": "Open Doors",
+   "url": "https://od.globaluni.ru/",
+   "city": "روسيا",
+   "levels": [
+    "ماجستير",
+    "دكتوراه",
+    "ما بعد الدكتوراه"
+   ],
+   "fields": [
+    "جميع التخصصات"
+   ],
+   "funding": "",
+   "deadline": null,
+   "status": "info",
+   "source": "od.globaluni.ru",
+   "found_at": "2026-12-23"
+  },
+  {
+   "id": "od-The-Festival-of-Peoples-of-the-World-was-held-at",
+   "kind": "news",
+   "title": "Open Doors: The Festival of Peoples of the World was held at MGSU",
+   "org": "Open Doors",
+   "url": "https://od.globaluni.ru/",
+   "city": "روسيا",
+   "levels": [
+    "ماجستير",
+    "دكتوراه",
+    "ما بعد الدكتوراه"
+   ],
+   "fields": [
+    "جميع التخصصات"
+   ],
+   "funding": "",
+   "deadline": null,
+   "status": "info",
+   "source": "od.globaluni.ru",
+   "found_at": "2026-12-23"
   },
   {
    "id": "od-Formula-for-Success-Opportunities-Growth-and-Peo",
@@ -53,7 +95,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-22"
+   "found_at": "2026-12-23"
   },
   {
    "id": "od-UrFU-Scientist-Named-Among-Top-2-Most-Cited-Rese",
@@ -74,49 +116,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-22"
-  },
-  {
-   "id": "od-Plekhanov-University-has-been-included-in-the-to",
-   "kind": "news",
-   "title": "Open Doors: Plekhanov University has been included in the top of the QS Sustainability Rankings 2027",
-   "org": "Open Doors",
-   "url": "https://od.globaluni.ru/",
-   "city": "روسيا",
-   "levels": [
-    "ماجستير",
-    "دكتوراه",
-    "ما بعد الدكتوراه"
-   ],
-   "fields": [
-    "جميع التخصصات"
-   ],
-   "funding": "",
-   "deadline": null,
-   "status": "info",
-   "source": "od.globaluni.ru",
-   "found_at": "2026-12-22"
-  },
-  {
-   "id": "od-HSE-Opens-Middle-East-Office-and-Signs-Agreement",
-   "kind": "news",
-   "title": "Open Doors: HSE Opens Middle East Office and Signs Agreement with UAE’s No. 1 University",
-   "org": "Open Doors",
-   "url": "https://od.globaluni.ru/",
-   "city": "روسيا",
-   "levels": [
-    "ماجستير",
-    "دكتوراه",
-    "ما بعد الدكتوراه"
-   ],
-   "fields": [
-    "جميع التخصصات"
-   ],
-   "funding": "",
-   "deadline": null,
-   "status": "info",
-   "source": "od.globaluni.ru",
-   "found_at": "2026-12-22"
+   "found_at": "2026-12-23"
   },
   {
    "id": "quota-gov-2027",
