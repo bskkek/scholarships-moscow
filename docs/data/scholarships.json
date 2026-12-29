@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-28T06:01:40.790169+00:00",
+ "updated_at": "2026-12-29T06:02:07.664526+00:00",
  "sources_status": {
   "od.globaluni.ru": {
    "ok": true,
    "count": 5,
-   "at": "2026-12-28"
+   "at": "2026-12-29"
   },
   "education-in-russia.com": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-28"
+   "at": "2026-12-29"
   }
  },
  "items": [
@@ -32,7 +32,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-28"
+   "found_at": "2026-12-29"
   },
   {
    "id": "od-UrFU-Scientist-Ranks-Second-Among-the-World-s-Yo",
@@ -53,7 +53,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-28"
+   "found_at": "2026-12-29"
   },
   {
    "id": "od-The-Festival-of-Peoples-of-the-World-was-held-at",
@@ -74,7 +74,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-28"
+   "found_at": "2026-12-29"
   },
   {
    "id": "od-Formula-for-Success-Opportunities-Growth-and-Peo",
@@ -95,7 +95,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-28"
+   "found_at": "2026-12-29"
   },
   {
    "id": "od-UrFU-Scientist-Named-Among-Top-2-Most-Cited-Rese",
@@ -116,7 +116,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-28"
+   "found_at": "2026-12-29"
   },
   {
    "id": "quota-gov-2027",
