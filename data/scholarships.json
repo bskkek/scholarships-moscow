@@ -1,18 +1,39 @@
 {
- "updated_at": "2026-12-29T06:02:07.664526+00:00",
+ "updated_at": "2026-12-30T06:02:09.378875+00:00",
  "sources_status": {
   "od.globaluni.ru": {
    "ok": true,
    "count": 5,
-   "at": "2026-12-29"
+   "at": "2026-12-30"
   },
   "education-in-russia.com": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-29"
+   "at": "2026-12-30"
   }
  },
  "items": [
+  {
+   "id": "od-Winter-Online-School-in-International-Management",
+   "kind": "news",
+   "title": "Open Doors: Winter Online School in International Management in English – 2027",
+   "org": "Open Doors",
+   "url": "https://od.globaluni.ru/",
+   "city": "روسيا",
+   "levels": [
+    "ماجستير",
+    "دكتوراه",
+    "ما بعد الدكتوراه"
+   ],
+   "fields": [
+    "جميع التخصصات"
+   ],
+   "funding": "",
+   "deadline": null,
+   "status": "info",
+   "source": "od.globaluni.ru",
+   "found_at": "2026-12-30"
+  },
   {
    "id": "od-The-Open-Doors-2026-has-concluded-for-participan",
    "kind": "news",
@@ -32,7 +53,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-29"
+   "found_at": "2026-12-30"
   },
   {
    "id": "od-UrFU-Scientist-Ranks-Second-Among-the-World-s-Yo",
@@ -53,7 +74,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-29"
+   "found_at": "2026-12-30"
   },
   {
    "id": "od-The-Festival-of-Peoples-of-the-World-was-held-at",
@@ -74,7 +95,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-29"
+   "found_at": "2026-12-30"
   },
   {
    "id": "od-Formula-for-Success-Opportunities-Growth-and-Peo",
@@ -95,28 +116,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2026-12-29"
-  },
-  {
-   "id": "od-UrFU-Scientist-Named-Among-Top-2-Most-Cited-Rese",
-   "kind": "news",
-   "title": "Open Doors: UrFU Scientist Named Among Top 2% Most-Cited Researchers Worldwide",
-   "org": "Open Doors",
-   "url": "https://od.globaluni.ru/",
-   "city": "روسيا",
-   "levels": [
-    "ماجستير",
-    "دكتوراه",
-    "ما بعد الدكتوراه"
-   ],
-   "fields": [
-    "جميع التخصصات"
-   ],
-   "funding": "",
-   "deadline": null,
-   "status": "info",
-   "source": "od.globaluni.ru",
-   "found_at": "2026-12-29"
+   "found_at": "2026-12-30"
   },
   {
    "id": "quota-gov-2027",
