@@ -1,15 +1,15 @@
 {
- "updated_at": "2027-01-01T06:01:47.689889+00:00",
+ "updated_at": "2027-01-02T06:02:00.479632+00:00",
  "sources_status": {
   "od.globaluni.ru": {
    "ok": true,
    "count": 5,
-   "at": "2027-01-01"
+   "at": "2027-01-02"
   },
   "education-in-russia.com": {
-   "ok": true,
-   "count": 0,
-   "at": "2027-01-01"
+   "ok": false,
+   "error": "<urlopen error [Errno 111] Connection refused>",
+   "at": "2027-01-02"
   }
  },
  "items": [
@@ -32,7 +32,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2027-01-01"
+   "found_at": "2027-01-02"
   },
   {
    "id": "od-The-Open-Doors-2026-has-concluded-for-participan",
@@ -53,7 +53,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2027-01-01"
+   "found_at": "2027-01-02"
   },
   {
    "id": "od-UrFU-Scientist-Ranks-Second-Among-the-World-s-Yo",
@@ -74,7 +74,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2027-01-01"
+   "found_at": "2027-01-02"
   },
   {
    "id": "od-The-Festival-of-Peoples-of-the-World-was-held-at",
@@ -95,7 +95,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2027-01-01"
+   "found_at": "2027-01-02"
   },
   {
    "id": "od-Formula-for-Success-Opportunities-Growth-and-Peo",
@@ -116,7 +116,7 @@
    "deadline": null,
    "status": "info",
    "source": "od.globaluni.ru",
-   "found_at": "2027-01-01"
+   "found_at": "2027-01-02"
   },
   {
    "id": "quota-gov-2027",
